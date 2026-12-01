@@ -6,7 +6,7 @@
 
 **Video:** *link to come (unlisted YouTube)*
 
-Lines marked ⚑ depend on things the repo can't confirm: work done after the 24 November demo, the status colour, and who does what next. Check them before you record (the list is at the end).
+Lines marked ⚑ depend on things the repo can't confirm: work done after the 24 November demo, and who does what next. Check them before you record (the list is at the end).
 
 ---
 
@@ -146,11 +146,11 @@ Slide numbers are from the [Vlog 2 deck](https://claude.ai/artifact/NVi2pAx6cmAP
 
 **SCREEN: slide 18, or camera. Chop, then Aubin.**
 
-**CHOP:** Our status is yellow: slightly off track. ⚑
+**CHOP:** Our status is green: we're on track. The core of Release 1, Prepare and Live, is built and online, ahead of our sprint plan, with 274 automated tests passing and every change reviewed.
 
-**CHOP:** There are three reasons. First, Release 1 isn't quite finished. The course page, the separate production database and the 40-phone test of Live mode are still open. ⚑ Second, our research is behind our build. We haven't interviewed a teacher yet, and this course is clear that you are not the user. Third, our planning documents, like the charter, the story map and the Gantt chart, exist on slides but not yet as documents in our repo, and our GitHub board needs refilling.
+**CHOP:** What we're watching: this week we finish the course page, the production database and the 40-phone test of Live mode. ⚑ Our research is behind our build: we haven't interviewed a teacher yet, and this course is clear that you are not the user. And our planning documents, like the charter, the story map and the Gantt chart, need to move from slides into the repo.
 
-**AUBIN:** Here's how we get back to green. We finish those Release 1 items by December 7, run our first teacher interviews in December and January, and write the planning documents and refill the board before the winter term starts. ⚑ The app itself is ahead of plan, so what's left is mostly research and documents, not code.
+**AUBIN:** So what's left is mostly research and documents, not code, and each has a date: interviews over the break, and the documents and the board done before January.
 
 ## Part 6: Next up (1:30)
 
@@ -166,7 +166,7 @@ Slide numbers are from the [Vlog 2 deck](https://claude.ai/artifact/NVi2pAx6cmAP
 
 **SCREEN: slides 21, 22 and 23, or camera. Both of you.**
 
-**AUBIN:** Do we feel on track? Yellow, like we said. The app is ahead of where we planned, research and documents are behind, and we know what to do about both.
+**AUBIN:** Do we feel on track? Yes: green, like we said. The app is ahead of where we planned. Research and documents are what we're catching up on, and we have a plan for both.
 
 **CHOP:** What we feel really good about is the decision to move to teachers. It cost us documents we'd already written, but building something our own users couldn't safely use would have been worse.
 
@@ -202,7 +202,7 @@ Slide numbers are from the [Vlog 2 deck](https://claude.ai/artifact/NVi2pAx6cmAP
 
 ## Before you record
 
-- [ ] **Status colour (Part 5, start of Part 7).** The script says yellow. Agree on it together, or change both parts.
+- [x] **Status colour (Part 5, start of Part 7).** Green, decided 1 December.
 - [ ] **Work since 24 November (Parts 3.7, 5 and 6).** The repo has no commits after the demo. If the course page, the production database or the 40-phone test is done, move it from "left" to "done".
 - [ ] **Your own lines (Parts 1 and 3.2).** Each of you reads your own contributions and fixes anything that isn't right. The brief wants each person to speak about their own work.
 - [ ] **Next up (Part 6).** The split is a proposal. Agree who does what, and when your next meeting is.
