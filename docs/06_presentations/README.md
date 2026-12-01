@@ -5,7 +5,7 @@ Each presentation gets its own folder with the slides (source and PDF) and any s
 | # | Folder | When | Status |
 |---|---|---|---|
 | 01 | [`01_work_in_progress_demo/`](01_work_in_progress_demo/): slides, PDF and demo script; 10 minutes plus 5 minutes of questions (UR Courses brief) | 24 Nov 2026 | Draft |
-| 02 | `02_progress_vlog_2/`: script, shot list and video link | 1 Dec 2026 | Planned |
+| 02 | [`02_progress_vlog_2/`](02_progress_vlog_2/): [script and shot list](02_progress_vlog_2/01_vlog_2_script.md), and the video link once it's up | 1 Dec 2026 | Draft |
 | 03 | `03_project_poster/` | ENSE 477 | Planned |
 | 04 | `04_project_video_demo/`: at most 10 minutes | ENSE 477 | Planned |
 | 05 | `05_project_commercial/`: at most 2 minutes | ENSE 477 | Planned |
