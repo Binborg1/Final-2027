@@ -1,10 +1,10 @@
 # Vlog 2: script and shot list
 
-**Funza Teacher Studio · ENSE 400 · v0.1 · 1 December 2026**
+**Funza Teacher Studio · ENSE 400 · v0.2 · 1 December 2026**
 
 **Length:** about 17 minutes (the limit is 20). **Speakers:** Aubin and Chop, both on camera. **Period covered:** Vlog 1 (15 October) to today.
 
-**Video:** *link to come (unlisted YouTube)*
+**Video (unlisted YouTube):** <https://youtu.be/Z4khw_gOUJQ>
 
 Lines marked ⚑ depend on things the repo can't confirm: work done after the 24 November demo, and who does what next. Check them before you record (the list is at the end).
 
